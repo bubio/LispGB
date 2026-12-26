@@ -12,6 +12,11 @@ Common Lisp（SBCL）で書いた Game Boy / Game Boy Color エミュレータ�
 [![CI Windows](https://github.com/bubio/LispGB/actions/workflows/ci-windows.yml/badge.svg)](https://github.com/bubio/LispGB/actions/workflows/ci-windows.yml)
 [![License](https://img.shields.io/github/license/bubio/LispGB)](LICENSE)
 
+<p align="center">
+  <img src="docs/screenshot.png" alt="LispGB で Tobu Tobu Girl のタイトル画面を表示したところ" width="592"><br>
+  <sub>Screenshot: <a href="https://tangramgames.itch.io/tobu-tobu-girl-deluxe">Tobu Tobu Girl Deluxe</a> by Tangram Games, licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</sub>
+</p>
+
 ## 機能
 
 - Game Boy（DMG）と Game Boy Color（CGB）の画面・4チャンネルのステレオ音声

@@ -12,6 +12,12 @@ The core is based on [RuxBoy](https://github.com/bubio/ruxboy), whose core origi
 [![CI Windows](https://github.com/bubio/LispGB/actions/workflows/ci-windows.yml/badge.svg)](https://github.com/bubio/LispGB/actions/workflows/ci-windows.yml)
 [![License](https://img.shields.io/github/license/bubio/LispGB)](LICENSE)
 
+<p align="center">
+  <img src="docs/screenshot.png" alt="When I displayed the title screen for ‘Tobu Tobu Girl’ in LispGB" width="592"><br>
+  <sub>Screenshot: <a href="https://tangramgames.itch.io/tobu-tobu-girl-deluxe">Tobu Tobu Girl Deluxe</a> by Tangram Games, licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</sub>
+</p>
+
+
 ## Features
 
 - Game Boy (DMG) and Game Boy Color (CGB) graphics, with four-channel stereo audio
